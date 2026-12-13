@@ -1,0 +1,7 @@
+# Private source material - never commit, link, or serve
+content/
+BRIEF.md
+
+# Local logs and scratch output
+*.log
+.preview.log
